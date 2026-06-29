@@ -1,0 +1,248 @@
+.page {
+  min-height: 100vh;
+  background: #f6f7f9;
+  color: #222;
+}
+
+.appbar {
+  background: #ffe500 !important;
+  color: #1f1f1f !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+  max-width: 1180px;
+  width: 100%;
+  min-height: 74px !important;
+  margin: 0 auto;
+  gap: 22px;
+}
+
+.logo {
+  color: #1f2d5c;
+  font-weight: 900 !important;
+  letter-spacing: -1px !important;
+  text-transform: lowercase;
+}
+
+.searchBox {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 220px;
+  height: 44px;
+  padding: 0 14px;
+  background: #fff;
+  border-radius: 4px;
+}
+
+.searchIcon {
+  color: #7c8491;
+}
+
+.searchInput {
+  width: 100%;
+  font-size: 15px !important;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.navLinks button {
+  color: #1f1f1f;
+  font-weight: 700;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 22px 18px 36px;
+}
+
+.hero {
+  min-height: 230px;
+  display: flex;
+  align-items: center;
+  padding: 32px;
+  margin-bottom: 22px;
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, rgba(20, 36, 79, 0.92), rgba(20, 36, 79, 0.52)),
+    url('https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1300&q=80')
+      center/cover;
+  color: #fff;
+}
+
+.hero div {
+  max-width: 560px;
+}
+
+.tag {
+  width: fit-content;
+  margin: 0 0 10px;
+  padding: 6px 10px;
+  background: #ffe500;
+  color: #1f1f1f;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-size: 38px;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.hero p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.categories {
+  display: grid;
+  gap: 18px;
+}
+
+.categoryBlock {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 14px;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid #e4e7ec;
+  border-radius: 8px;
+}
+
+.categoryMain,
+.miniCard {
+  overflow: hidden;
+  border: 1px solid #edf0f4;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.categoryMain img,
+.miniCard img {
+  width: 100%;
+  height: 145px;
+  display: block;
+  object-fit: cover;
+}
+
+.categoryMain h2 {
+  margin: 0;
+  padding: 12px;
+  color: #1f2d5c;
+  font-size: 20px;
+  letter-spacing: 0;
+}
+
+.miniCards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.miniCard p {
+  margin: 0;
+  padding: 11px 12px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 24px max(18px, calc((100% - 1180px) / 2));
+  background: #1f2d5c;
+  color: #fff;
+}
+
+.footer p {
+  margin: 6px 0 0;
+  color: #d9e0f3;
+}
+
+.footerLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.footerLinks a {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 820px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 12px 16px !important;
+  }
+
+  .searchBox {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .navLinks {
+    margin-left: auto;
+  }
+
+  .navLinks button {
+    min-width: auto;
+    padding-inline: 6px;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 24px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .categoryBlock {
+    grid-template-columns: 1fr;
+  }
+
+  .miniCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 520px) {
+  .navLinks {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .navLinks button .MuiButton-startIcon {
+    margin-right: 4px;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .miniCards {
+    grid-template-columns: 1fr;
+  }
+}
